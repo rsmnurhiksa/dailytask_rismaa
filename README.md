@@ -68,8 +68,8 @@ Beberapa widget yang diterapkan dalam aplikasi:
 
 ## 👩‍🎓 Identitas Pengembang
 
-- **Nama:** [Nama Mahasiswa]
-- **NIM:** [NIM Mahasiswa]
+- **Nama:** Risma Nurhiksa
+- **NIM:** 23552011446
 - **Kelas:** TIF RM 24B
 - **Mata Kuliah:** Pemrograman Mobile 2
 - **Universitas:** Universitas Teknologi Bandung
